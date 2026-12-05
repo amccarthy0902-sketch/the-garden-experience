@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share favorite Knicks players, seasons and feedback about The Garden Experience.">
+    <meta name="keywords" content="Knicks fan feedback, New York basketball, favorite Knicks players, fan form">
+    <title>Fan Corner | The Garden Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="analytics.js" defer></script>
+</head>
+<body id="top">
+    <header>
+        <div class="brand"><a href="index.html" class="logo">TGE</a><div><div class="site-name">THE GARDEN EXPERIENCE</div><p>Knicks history, my favorite seasons, and the team today</p></div></div>
+        <span class="unofficial">INDEPENDENT FAN WEBSITE</span>
+    </header>
+    <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="garden.html">The Garden</a>
+            <a href="legends.html">Knicks Legends</a>
+            <a href="seasons.html">Top 10 Seasons</a>
+            <a href="today.html">Today&#x27;s Knicks</a>
+            <a href="fan.html" aria-current="page">Fan Corner</a>
+    </nav>
+    <main>
+        <section class="hero"><div><p class="eyebrow">FAN CORNER</p><h1>What Do You Think?</h1><p class="lead">I know not every Knicks fan is going to agree with my rankings.</p><p>I'd like to know who your favorite player is and what you think I should include next. Even if you just started following the Knicks, there is probably something on this site you have an opinion about.</p></div><figure><img src="assets/fan.svg" alt="Illustration of a basketball and the markings of a court" width="900" height="450"><figcaption>Original fan illustration for this class project.</figcaption></figure></section>
+        <section class="panel"><h2>Fan feedback</h2><p>This is a practice form for my class website. Nothing is sent or stored; please use sample information.</p>
+            <form action="#" method="post" onsubmit="return false;">
+                <label for="name">Name</label><input id="name" name="fan_name" type="text" required>
+                <label for="email">Email</label><input id="email" name="fan_email" type="email" required>
+                <label for="favorite">Favorite page</label><select id="favorite" name="favorite_page"><option>Home</option><option>The Garden</option><option>Knicks Legends</option><option>Top 10 Seasons</option><option>Today's Knicks</option><option>Fan Corner</option></select>
+                <label for="rating">Site rating (1–5)</label><select id="rating" name="site_rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+                <label for="comments">What would you add?</label><textarea id="comments" name="comments" rows="4"></textarea>
+                <button type="submit">Submit</button>
+            </form><p class="small">Example contact link: <a href="mailto:contact@example.com">contact@example.com</a> (placeholder for this class project).</p></section>
+    </main>
+    <footer>
+        <p>The Garden Experience &middot; An independent, unofficial New York Knicks fan project.</p>
+        <p>CIS 300 class project &middot; <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
